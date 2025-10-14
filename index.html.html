@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marcas Agro</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #f4f4f4, #e8e8e8);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    h1 {
+      color: #2b2b2b;
+      font-size: 1.8em;
+      margin-bottom: 40px;
+      text-align: center;
+      font-weight: 600;
+      text-transform: uppercase; /* texto em maiúsculo */
+    }
+
+    .brands {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between; /* garante que o botão fique na base do card */
+      align-items: center;
+      padding: 25px 20px;
+      border-radius: 16px;
+      background: #fff;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      width: 230px;
+      height: 340px; /* altura fixa para todos os cards */
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .brand:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    }
+
+    .brand img {
+      width: 140px;       /* largura máxima da imagem */
+      height: 100px;      /* altura máxima da imagem */
+      object-fit: contain; /* mantém proporção sem cortar */
+      margin-bottom: 15px;
+      background: #fff;    /* opcional: fundo branco para logos transparentes */
+      padding: 5px;        /* opcional: espaço interno */
+      border-radius: 8px;  /* opcional: deixa levemente arredondado */
+    }
+
+    .brand a {
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1em;
+      display: inline-block;
+      padding: 8px 18px;
+      border-radius: 8px;
+      color: #fff;
+      transition: background 0.3s ease;
+      margin-top: auto; /* empurra o botão para a base do card */
+    }
+
+    .agroflex a { background-color: #f1752f; }
+    .plasticultura a { background-color: #157b4d; }
+    .cottonwrap a { background-color: #cbe090; color: #2b2b2b; }
+    .flextelas a { background-color: #003f6f; }
+
+    .agroflex a:hover { background-color: #d96423; }
+    .plasticultura a:hover { background-color: #0f633c; }
+    .cottonwrap a:hover { background-color: #b5cc7d; }
+    .flextelas a:hover { background-color: #002b4f; }
+
+    footer {
+      margin-top: 50px;
+      font-size: 0.9em;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <h1>CONHEÇA NOSSAS MARCAS E SUAS SOLUÇÕES</h1>
+
+  <div class="brands">
+    <div class="brand agroflex">
+      <img src="Instagram Agroflex branco s fundo.png" alt="Agroflex Logo">
+      <a href="https://www.agroflexbrasil.com/" target="_blank">Agroflex</a>
+    </div>
+
+    <div class="brand plasticultura">
+      <img src="Logo PBR Branco.png" alt="Plasticultura BR Logo">
+      <a href="https://www.plasticulturabr.com/" target="_blank">Plasticultura BR</a>
+    </div>
+
+    <div class="brand cottonwrap">
+      <img src="LOGO COTTON WRAP.png" alt="Cotton Wrap Logo">
+      <a href="https://www.cottonwrap.com.br/" target="_blank">Cotton Wrap</a>
+    </div>
+
+    <div class="brand flextelas">
+      <img src="Logomarca Flextelas (branco).png" alt="Flextelas Logo">
+      <a href="https://flextelas.com.br/" target="_blank">Flextelas</a>
+    </div>
+  </div>
+
+  <footer>© 2025 Marcas Agro. Todos os direitos reservados.</footer>
+</body>
+</html>
